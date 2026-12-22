@@ -9,6 +9,7 @@ the GitHub release and Sparkle's update window show.
 
 ### Added
 
+- A Sync button on the toolbar, between Refresh and Copy to, opens Sync Folders for the two panes. Saved toolbars get it once, after Refresh (at the end if Refresh was removed); View > Customize Toolbar moves or removes it.
 - File servers found on your network (Bonjour, SMB and AFP) that have nothing mounted show in the sidebar's Locations with a grey icon, as in Finder; clicking one connects to it. Your own Mac, and servers you already have a share mounted from, are left out. The list is looked up at launch and again whenever a share is mounted or unmounted.
 
 ### Changed

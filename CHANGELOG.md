@@ -15,6 +15,10 @@ the GitHub release and Sparkle's update window show.
 
 - The sidebar groups network shares by server: two or more shares from one server sit under a collapsible server row (a chevron shows or hides them), indented below it, and the server's eject button unmounts all of them. A server with a single share stays a plain row. The order you drag them into, and which servers are collapsed, are remembered. In a narrow sidebar a long server address is cut off with an ellipsis; drag the sidebar wider to see it.
 
+### Fixed
+
+- Items moved or deleted stayed in the list until the folder had been read again, which takes a while on a slow or large folder (a network share, say). They now leave it as soon as the job finishes.
+
 ## [0.36.2] - 2026-12-21
 
 ### Fixed
